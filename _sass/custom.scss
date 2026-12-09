@@ -501,3 +501,71 @@ main {
     animation: none !important;
   }
 }
+
+// ---------------------------------------------------------------------------
+//  Additions: video embeds and figure captions on project pages
+// ---------------------------------------------------------------------------
+
+// A YouTube video that keeps its 16:9 shape at any width.
+.video-embed {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  margin: $s-3 0 $s-2;
+}
+
+.video-embed iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  border-radius: 4px;
+}
+
+// The line under a figure or a video.
+.caption {
+  font-size: .875rem;
+  color: $muted;
+  line-height: 1.45;
+  margin: $s-1 0 $s-4;
+}
+
+// Pictures inside the text of a project page get a little air and soft corners.
+.project p > img {
+  display: block;
+  margin: $s-3 auto $s-1;
+  border-radius: 4px;
+}
+
+// Two pictures side by side, cropped to the same shape.
+.fig-pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: $s-2;
+  margin: $s-3 0 $s-1;
+}
+
+.fig-pair img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+// The same, for renders and drawings that should be shown whole, not cropped.
+.fig-pair.contain img {
+  aspect-ratio: 3 / 2;
+  object-fit: contain;
+  background: #f2f2f2;
+}
+
+// A two-column summary table: the labels in the first column stay on one line.
+.summary th:first-child,
+.summary td:first-child {
+  white-space: nowrap;
+  overflow-wrap: normal;
+  padding-right: $s-4;
+  vertical-align: top;
+  color: $muted;
+}
