@@ -7,7 +7,7 @@ technologies:
   - Fusion 360
   - NablaFlow AeroCloud
   - Python
-featured: true
+featured: false
 image: /assets/images/rim-cfd.jpg
 imagealt: CFD rendering of a trispoke wheel with surface pressure coloring and streamlines
 ---
