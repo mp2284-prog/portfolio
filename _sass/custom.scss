@@ -569,3 +569,10 @@ main {
   vertical-align: top;
   color: $muted;
 }
+
+// A long equation scrolls sideways on a narrow screen instead of widening the page.
+mjx-container[display="true"] {
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+}
